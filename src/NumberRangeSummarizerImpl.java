@@ -1,0 +1,2 @@
+public class NumberRangeSummarizerImpl {
+}
